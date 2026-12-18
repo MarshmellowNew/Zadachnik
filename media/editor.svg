@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="800" height="470" rx="14" fill="#14161b"/>
+<rect x="8" y="8" width="784" height="36" rx="8" fill="#232730"/>
+<text x="20" y="31" fill="#c9ccd6" font-size="13">Scene  Project  Debug  Editor  Help</text>
+<g fill="#3a3f4d"><rect x="330" y="14" width="34" height="24" rx="6"/><rect x="370" y="14" width="34" height="24" rx="6"/><rect x="410" y="14" width="52" height="24" rx="6"/></g>
+<text x="338" y="31" fill="#fff" font-size="12">2D</text><text x="378" y="31" fill="#fff" font-size="12">3D</text><text x="418" y="31" fill="#fff" font-size="12">Script</text>
+<path d="M600 18l16 12-16 12z" fill="#7bd88f"/><rect x="630" y="18" width="5" height="24" fill="#c9ccd6"/><rect x="640" y="18" width="5" height="24" fill="#c9ccd6"/><rect x="662" y="20" width="20" height="20" fill="#e57373"/><text x="700" y="35" fill="#ffd479" font-size="13">Build</text>
+<rect x="8" y="52" width="170" height="190" rx="8" fill="#1d2027" stroke="#3a3f4d"/><text x="20" y="74" fill="#fff" font-size="14" font-weight="700">Scene</text><text x="20" y="92" fill="#9aa0b1" font-size="11">узлы твоей сцены</text>
+<text x="20" y="122" fill="#c9ccd6" font-size="13">Main</text><text x="36" y="144" fill="#c9ccd6" font-size="13">Sprite2D</text><line x1="26" y1="126" x2="26" y2="140" stroke="#6b7184"/>
+<rect x="8" y="250" width="170" height="150" rx="8" fill="#1d2027" stroke="#3a3f4d"/><text x="20" y="272" fill="#fff" font-size="14" font-weight="700">FileSystem</text><text x="20" y="290" fill="#9aa0b1" font-size="11">файлы проекта</text>
+<text x="20" y="318" fill="#c9ccd6" font-size="13">icon.svg</text><text x="20" y="338" fill="#c9ccd6" font-size="13">main.tscn</text><text x="20" y="358" fill="#c9ccd6" font-size="13">Main.cs</text>
+<rect x="186" y="52" width="430" height="348" rx="8" fill="#101216" stroke="#3a3f4d"/><text x="200" y="74" fill="#fff" font-size="14" font-weight="700">Viewport</text><text x="200" y="92" fill="#9aa0b1" font-size="11">окно сцены: здесь двигаешь картинки мышкой</text>
+<rect x="360" y="190" width="80" height="80" rx="10" fill="#478cbf"/>
+<rect x="624" y="52" width="168" height="348" rx="8" fill="#1d2027" stroke="#3a3f4d"/><text x="636" y="74" fill="#fff" font-size="14" font-weight="700">Inspector</text><text x="636" y="92" fill="#9aa0b1" font-size="11">свойства выбранного узла</text>
+<text x="636" y="124" fill="#c9ccd6" font-size="12">Position  200, 150</text><text x="636" y="148" fill="#c9ccd6" font-size="12">Rotation  0</text><text x="636" y="172" fill="#c9ccd6" font-size="12">Scale  1, 1</text><text x="636" y="196" fill="#c9ccd6" font-size="12">Modulate</text><text x="636" y="220" fill="#c9ccd6" font-size="12">Texture</text>
+<rect x="186" y="408" width="606" height="54" rx="8" fill="#1d2027" stroke="#3a3f4d"/><text x="200" y="430" fill="#fff" font-size="14" font-weight="700">Output</text><text x="270" y="430" fill="#9aa0b1" font-size="11">сюда приходят надписи из GD.Print и ошибки</text><text x="200" y="450" fill="#7bd88f" font-size="12">Привет! Я строю свою игру.</text>
+<g font-size="12" font-weight="700" text-anchor="middle"><g fill="#ffd479"><circle cx="166" cy="62" r="11"/><circle cx="166" cy="260" r="11"/><circle cx="604" cy="62" r="11"/><circle cx="780" cy="62" r="11"/><circle cx="780" cy="418" r="11"/><circle cx="560" cy="26" r="11"/></g><g fill="#14161b"><text x="166" y="66">1</text><text x="166" y="264">2</text><text x="604" y="66">3</text><text x="780" y="66">4</text><text x="780" y="422">5</text><text x="560" y="30">6</text></g></g>
+</svg>
